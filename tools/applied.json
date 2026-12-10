@@ -1,0 +1,14 @@
+{
+  "applied": [
+    "renderer-honour-reduced-motion"
+  ],
+  "runs": [
+    {
+      "date": "2026-12-10",
+      "id": "renderer-honour-reduced-motion",
+      "result": "applied",
+      "title": "把系统的「减少动态效果」传给渲染器，别再抖屏、别喷满屏粒子"
+    }
+  ],
+  "failed": {}
+}

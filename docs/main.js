@@ -23,7 +23,7 @@
   const confirmClear = $('confirm-clear');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const narrowPortrait = matchMedia('(max-width: 580px) and (orientation: portrait)');
-  const renderer = window.BirdRenderer.create(canvas);
+  const renderer = window.BirdRenderer.create(canvas, { reducedMotion: reduced.matches });
   const cap = 5;
   const cardDeck = [
     { id: 'blast', name: '超载火药', icon: '💣', tier: '稀有', edge: '#ffae63', top: '#674341', desc: 'TNT 和黑鸟的爆炸范围增加 25%。' },
