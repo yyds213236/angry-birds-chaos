@@ -657,6 +657,11 @@
   canvas.addEventListener('lostpointercapture', cancelDrag);
   window.addEventListener('blur', cancelGesture);
   window.addEventListener('resize', cancelGesture);
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) return;
+    cancelGesture();
+    clearTimeout(pendingResult);
+  });
 
   canvas.addEventListener('keydown', event => {
     if (event.altKey || event.ctrlKey || event.metaKey || gesture) return;

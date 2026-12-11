@@ -1,6 +1,7 @@
 {
   "applied": [
-    "renderer-honour-reduced-motion"
+    "renderer-honour-reduced-motion",
+    "pause-on-tab-hidden"
   ],
   "runs": [
     {
@@ -8,6 +9,12 @@
       "id": "renderer-honour-reduced-motion",
       "result": "applied",
       "title": "把系统的「减少动态效果」传给渲染器，别再抖屏、别喷满屏粒子"
+    },
+    {
+      "date": "2026-12-11",
+      "id": "pause-on-tab-hidden",
+      "result": "applied",
+      "title": "切到后台时取消拖拽并撤掉待弹的结算窗"
     }
   ],
   "failed": {}
