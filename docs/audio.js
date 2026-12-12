@@ -187,5 +187,10 @@
     return true;
   }
 
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden || !context || context.state !== "running") return;
+    context.suspend().catch(() => {});
+  });
+
   window.BirdAudio = { unlock, play, setMuted, isMuted: () => muted };
 })();

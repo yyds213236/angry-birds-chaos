@@ -1,7 +1,8 @@
 {
   "applied": [
     "renderer-honour-reduced-motion",
-    "pause-on-tab-hidden"
+    "pause-on-tab-hidden",
+    "audio-suspend-when-hidden"
   ],
   "runs": [
     {
@@ -15,6 +16,12 @@
       "id": "pause-on-tab-hidden",
       "result": "applied",
       "title": "切到后台时取消拖拽并撤掉待弹的结算窗"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "audio-suspend-when-hidden",
+      "result": "applied",
+      "title": "页面隐藏时挂起 AudioContext"
     }
   ],
   "failed": {}
