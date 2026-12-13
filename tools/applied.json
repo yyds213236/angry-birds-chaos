@@ -2,7 +2,8 @@
   "applied": [
     "renderer-honour-reduced-motion",
     "pause-on-tab-hidden",
-    "audio-suspend-when-hidden"
+    "audio-suspend-when-hidden",
+    "meta-apple-mobile-web-app"
   ],
   "runs": [
     {
@@ -22,6 +23,12 @@
       "id": "audio-suspend-when-hidden",
       "result": "applied",
       "title": "页面隐藏时挂起 AudioContext"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "meta-apple-mobile-web-app",
+      "result": "applied",
+      "title": "补 apple-mobile-web-app-* 与 mobile-web-app-capable，主屏打开时不再显示浏览器外壳"
     }
   ],
   "failed": {}
