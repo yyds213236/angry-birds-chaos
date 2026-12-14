@@ -3,7 +3,8 @@
     "renderer-honour-reduced-motion",
     "pause-on-tab-hidden",
     "audio-suspend-when-hidden",
-    "meta-apple-mobile-web-app"
+    "meta-apple-mobile-web-app",
+    "meta-color-scheme-and-format-detection"
   ],
   "runs": [
     {
@@ -29,6 +30,12 @@
       "id": "meta-apple-mobile-web-app",
       "result": "applied",
       "title": "补 apple-mobile-web-app-* 与 mobile-web-app-capable，主屏打开时不再显示浏览器外壳"
+    },
+    {
+      "date": "2026-12-14",
+      "id": "meta-color-scheme-and-format-detection",
+      "result": "applied",
+      "title": "声明 color-scheme: dark 并关掉 iOS 把数字识别成电话"
     }
   ],
   "failed": {}
