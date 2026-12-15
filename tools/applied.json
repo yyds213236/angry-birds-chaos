@@ -4,7 +4,8 @@
     "pause-on-tab-hidden",
     "audio-suspend-when-hidden",
     "meta-apple-mobile-web-app",
-    "meta-color-scheme-and-format-detection"
+    "meta-color-scheme-and-format-detection",
+    "open-graph-twitter-cards"
   ],
   "runs": [
     {
@@ -36,6 +37,12 @@
       "id": "meta-color-scheme-and-format-detection",
       "result": "applied",
       "title": "声明 color-scheme: dark 并关掉 iOS 把数字识别成电话"
+    },
+    {
+      "date": "2026-12-15",
+      "id": "open-graph-twitter-cards",
+      "result": "applied",
+      "title": "补 Open Graph / Twitter 分享卡片，用 arena.webp 当预览图"
     }
   ],
   "failed": {}
