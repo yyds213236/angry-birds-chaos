@@ -5,7 +5,8 @@
     "audio-suspend-when-hidden",
     "meta-apple-mobile-web-app",
     "meta-color-scheme-and-format-detection",
-    "open-graph-twitter-cards"
+    "open-graph-twitter-cards",
+    "preload-arena-image"
   ],
   "runs": [
     {
@@ -43,6 +44,12 @@
       "id": "open-graph-twitter-cards",
       "result": "applied",
       "title": "补 Open Graph / Twitter 分享卡片，用 arena.webp 当预览图"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "preload-arena-image",
+      "result": "applied",
+      "title": "预加载 arena.webp，首帧不再白底闪一下"
     }
   ],
   "failed": {}
