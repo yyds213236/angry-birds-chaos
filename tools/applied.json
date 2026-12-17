@@ -6,7 +6,8 @@
     "meta-apple-mobile-web-app",
     "meta-color-scheme-and-format-detection",
     "open-graph-twitter-cards",
-    "preload-arena-image"
+    "preload-arena-image",
+    "canvas-role-application"
   ],
   "runs": [
     {
@@ -50,6 +51,12 @@
       "id": "preload-arena-image",
       "result": "applied",
       "title": "预加载 arena.webp，首帧不再白底闪一下"
+    },
+    {
+      "date": "2026-12-17",
+      "id": "canvas-role-application",
+      "result": "applied",
+      "title": "给战场 canvas 加 role=\"application\"，读屏器不再把方向键当成浏览命令"
     }
   ],
   "failed": {}
