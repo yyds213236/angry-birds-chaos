@@ -7,7 +7,8 @@
     "meta-color-scheme-and-format-detection",
     "open-graph-twitter-cards",
     "preload-arena-image",
-    "canvas-role-application"
+    "canvas-role-application",
+    "skip-link-to-arena"
   ],
   "runs": [
     {
@@ -57,6 +58,12 @@
       "id": "canvas-role-application",
       "result": "applied",
       "title": "给战场 canvas 加 role=\"application\"，读屏器不再把方向键当成浏览命令"
+    },
+    {
+      "date": "2026-12-18",
+      "id": "skip-link-to-arena",
+      "result": "applied",
+      "title": "加一条「跳到战场」的跳转链接，键盘用户不用一路 Tab 过页头"
     }
   ],
   "failed": {}
