@@ -8,7 +8,8 @@
     "open-graph-twitter-cards",
     "preload-arena-image",
     "canvas-role-application",
-    "skip-link-to-arena"
+    "skip-link-to-arena",
+    "target-readout-readable"
   ],
   "runs": [
     {
@@ -64,6 +65,12 @@
       "id": "skip-link-to-arena",
       "result": "applied",
       "title": "加一条「跳到战场」的跳转链接，键盘用户不用一路 Tab 过页头"
+    },
+    {
+      "date": "2026-12-20",
+      "id": "target-readout-readable",
+      "result": "applied",
+      "title": "把「剩余小猪」读数从 aria-hidden 里放出来"
     }
   ],
   "failed": {}
