@@ -9,7 +9,8 @@
     "preload-arena-image",
     "canvas-role-application",
     "skip-link-to-arena",
-    "target-readout-readable"
+    "target-readout-readable",
+    "aria-keyshortcuts-on-buttons"
   ],
   "runs": [
     {
@@ -71,6 +72,12 @@
       "id": "target-readout-readable",
       "result": "applied",
       "title": "把「剩余小猪」读数从 aria-hidden 里放出来"
+    },
+    {
+      "date": "2026-12-21",
+      "id": "aria-keyshortcuts-on-buttons",
+      "result": "applied",
+      "title": "给重玩/技能按钮标上 aria-keyshortcuts"
     }
   ],
   "failed": {}
