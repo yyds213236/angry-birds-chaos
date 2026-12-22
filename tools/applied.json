@@ -10,7 +10,8 @@
     "canvas-role-application",
     "skip-link-to-arena",
     "target-readout-readable",
-    "aria-keyshortcuts-on-buttons"
+    "aria-keyshortcuts-on-buttons",
+    "body-overscroll-behavior"
   ],
   "runs": [
     {
@@ -78,6 +79,12 @@
       "id": "aria-keyshortcuts-on-buttons",
       "result": "applied",
       "title": "给重玩/技能按钮标上 aria-keyshortcuts"
+    },
+    {
+      "date": "2026-12-22",
+      "id": "body-overscroll-behavior",
+      "result": "applied",
+      "title": "body 加 overscroll-behavior: none，下拉不再触发刷新"
     }
   ],
   "failed": {}
