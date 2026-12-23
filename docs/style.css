@@ -18,6 +18,8 @@ body {
   color: var(--ink);
   background: radial-gradient(ellipse at 52% 1%, #41225e 0, #281845 46%, var(--bg) 82%);
   min-height: 100svh;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 button { font: inherit; cursor: pointer; }
 button:disabled { cursor: default; }

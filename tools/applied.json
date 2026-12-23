@@ -11,7 +11,8 @@
     "skip-link-to-arena",
     "target-readout-readable",
     "aria-keyshortcuts-on-buttons",
-    "body-overscroll-behavior"
+    "body-overscroll-behavior",
+    "text-size-adjust"
   ],
   "runs": [
     {
@@ -85,6 +86,12 @@
       "id": "body-overscroll-behavior",
       "result": "applied",
       "title": "body 加 overscroll-behavior: none，下拉不再触发刷新"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "text-size-adjust",
+      "result": "applied",
+      "title": "锁定 -webkit-text-size-adjust，横竖屏切换时字号不乱跳"
     }
   ],
   "failed": {}
