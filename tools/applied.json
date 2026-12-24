@@ -12,7 +12,8 @@
     "target-readout-readable",
     "aria-keyshortcuts-on-buttons",
     "body-overscroll-behavior",
-    "text-size-adjust"
+    "text-size-adjust",
+    "button-touch-action-and-select"
   ],
   "runs": [
     {
@@ -92,6 +93,12 @@
       "id": "text-size-adjust",
       "result": "applied",
       "title": "锁定 -webkit-text-size-adjust，横竖屏切换时字号不乱跳"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "button-touch-action-and-select",
+      "result": "applied",
+      "title": "按钮补 touch-action: manipulation 和 user-select: none"
     }
   ],
   "failed": {}

@@ -21,7 +21,7 @@ body {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
 }
-button { font: inherit; cursor: pointer; }
+button { font: inherit; cursor: pointer; touch-action: manipulation; user-select: none; }
 button:disabled { cursor: default; }
 button, canvas { -webkit-tap-highlight-color: transparent; }
 button:focus-visible, canvas:focus-visible { outline: 3px solid #ffdc81; outline-offset: 4px; }
