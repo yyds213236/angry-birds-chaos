@@ -13,7 +13,8 @@
     "aria-keyshortcuts-on-buttons",
     "body-overscroll-behavior",
     "text-size-adjust",
-    "button-touch-action-and-select"
+    "button-touch-action-and-select",
+    "hover-none-reset"
   ],
   "runs": [
     {
@@ -99,6 +100,12 @@
       "id": "button-touch-action-and-select",
       "result": "applied",
       "title": "按钮补 touch-action: manipulation 和 user-select: none"
+    },
+    {
+      "date": "2026-12-25",
+      "id": "hover-none-reset",
+      "result": "applied",
+      "title": "触屏设备上清掉 hover 残留，按一下不会一直亮着"
     }
   ],
   "failed": {}

@@ -26,6 +26,12 @@ button:disabled { cursor: default; }
 button, canvas { -webkit-tap-highlight-color: transparent; }
 button:focus-visible, canvas:focus-visible { outline: 3px solid #ffdc81; outline-offset: 4px; }
 [hidden] { display: none !important; }
+
+/* 触屏没有真正的 hover：按下后 :hover 会一直粘住，把按钮留在悬浮态。 */
+@media (hover: none) {
+  .icon-btn:hover, .soft-btn:hover { background: #392753; transform: none; }
+  .primary-btn:hover:not(:disabled) { background: #ffd45f; transform: none; }
+}
 .wrap { width: min(1232px, calc(100% - 64px)); margin-inline: auto; }
 .site-header { background: #1c122fce; border-bottom: 1px solid #815e9d56; }
 .header-inner { min-height: 75px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
