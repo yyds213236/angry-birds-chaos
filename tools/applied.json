@@ -14,7 +14,8 @@
     "body-overscroll-behavior",
     "text-size-adjust",
     "button-touch-action-and-select",
-    "hover-none-reset"
+    "hover-none-reset",
+    "paused-hide-crosshair"
   ],
   "runs": [
     {
@@ -106,6 +107,12 @@
       "id": "hover-none-reset",
       "result": "applied",
       "title": "触屏设备上清掉 hover 残留，按一下不会一直亮着"
+    },
+    {
+      "date": "2026-12-26",
+      "id": "paused-hide-crosshair",
+      "result": "applied",
+      "title": "弹窗打开时把战场准星换回普通箭头"
     }
   ],
   "failed": {}
