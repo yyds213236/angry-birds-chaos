@@ -446,3 +446,11 @@ dialog p, dialog dd { color: #e3d2ef; font-size: 14px; line-height: 1.6; }
   .card-emoji { font-size: 21px; }
   .card-tier { margin: 5px 0 3px; }
 }
+
+/* 系统开启「增强对比度」时，把偏淡的边框和次要文字压深一档。 */
+@media (prefers-contrast: more) {
+  :root { --line: #9276b4; --muted: #efe4fb; }
+  .stage-node { border-color: #a98cc8; }
+  .game-info, .best-score, .empty-run { color: #f3e9ff; }
+  .score-card, .target-card { border-color: #180d28; }
+}
