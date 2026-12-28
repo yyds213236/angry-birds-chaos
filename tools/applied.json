@@ -16,7 +16,8 @@
     "button-touch-action-and-select",
     "hover-none-reset",
     "paused-hide-crosshair",
-    "prefers-contrast-more"
+    "prefers-contrast-more",
+    "prefers-reduced-transparency"
   ],
   "runs": [
     {
@@ -120,6 +121,12 @@
       "id": "prefers-contrast-more",
       "result": "applied",
       "title": "支持系统「增强对比度」：边框和次要文字加深"
+    },
+    {
+      "date": "2026-12-28",
+      "id": "prefers-reduced-transparency",
+      "result": "applied",
+      "title": "系统要求减少透明时，关掉毛玻璃背景"
     }
   ],
   "failed": {}

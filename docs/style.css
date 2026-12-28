@@ -454,3 +454,9 @@ dialog p, dialog dd { color: #e3d2ef; font-size: 14px; line-height: 1.6; }
   .game-info, .best-score, .empty-run { color: #f3e9ff; }
   .score-card, .target-card { border-color: #180d28; }
 }
+
+/* 系统开启「减少透明度」时，别再用毛玻璃。 */
+@media (prefers-reduced-transparency: reduce) {
+  dialog::backdrop { background: #190e37f2; backdrop-filter: none; }
+  .site-header { background: #1c122f; }
+}
