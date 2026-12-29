@@ -181,7 +181,7 @@ kbd { font: inherit; font-size: 10px; padding: 2px 4px; border: 1px solid curren
 .upgrade-chip b { color: #ffc961; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .noscript { position: absolute; z-index: 5; top: 25%; left: 10%; color: #321448; font-weight: 900; }
-dialog { color: var(--ink); border: 1px solid #8868aa; background: #291c46; box-shadow: 0 10px 0 #150e29, 0 25px 100px #0f081de0; border-radius: 23px; max-height: calc(100dvh - 34px); overflow: auto; }
+dialog { color: var(--ink); border: 1px solid #8868aa; background: #291c46; box-shadow: 0 10px 0 #150e29, 0 25px 100px #0f081de0; border-radius: 23px; max-height: calc(100dvh - 34px); overflow: auto; overscroll-behavior: contain; }
 dialog::backdrop { background: #190e37ba; backdrop-filter: blur(5px); }
 dialog[open] { animation: dialog-in .24s cubic-bezier(.19,.89,.37,1.14); }
 @keyframes dialog-in { from { opacity: 0; transform: translateY(12px) scale(.98) } to { opacity: 1; transform: none } }

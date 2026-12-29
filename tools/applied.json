@@ -17,7 +17,8 @@
     "hover-none-reset",
     "paused-hide-crosshair",
     "prefers-contrast-more",
-    "prefers-reduced-transparency"
+    "prefers-reduced-transparency",
+    "dialog-overscroll-contain"
   ],
   "runs": [
     {
@@ -127,6 +128,12 @@
       "id": "prefers-reduced-transparency",
       "result": "applied",
       "title": "系统要求减少透明时，关掉毛玻璃背景"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "dialog-overscroll-contain",
+      "result": "applied",
+      "title": "弹窗内部滚动加 overscroll-behavior: contain"
     }
   ],
   "failed": {}
