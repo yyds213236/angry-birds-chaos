@@ -460,3 +460,20 @@ dialog p, dialog dd { color: #e3d2ef; font-size: 14px; line-height: 1.6; }
   dialog::backdrop { background: #190e37f2; backdrop-filter: none; }
   .site-header { background: #1c122f; }
 }
+
+/* 跳转链接：不聚焦时藏起来，Tab 到它才显示在页头之上。 */
+.skip-link {
+  position: absolute;
+  left: 12px;
+  top: -60px;
+  z-index: 20;
+  padding: 10px 14px;
+  border-radius: 10px;
+  color: #2e1737;
+  background: #ffd45f;
+  font-size: 14px;
+  font-weight: 850;
+  text-decoration: none;
+  transition: top .16s ease;
+}
+.skip-link:focus-visible { top: 12px; outline: 3px solid #ffdc81; outline-offset: 3px; }
