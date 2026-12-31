@@ -25,3 +25,10 @@
 - 看还剩多少：`python3 ../daily-tune/daily_tune.py --status`
 - 想看它明天会改什么：`python3 ../daily-tune/daily_tune.py --dry-run --project angry-birds-chaos`
 - 想暂停：`bash ../daily-tune/uninstall.sh`（只摘掉定时任务，不动代码和 backlog）。想临时跳过某一条，把它的 `id` 写进 `tools/applied.json` 的 `applied` 数组。
+
+## 已知问题
+
+- 只有 SVG 的 `rel="icon"`，没有 PNG 的 `apple-touch-icon`：iOS 添加到主屏时图标会是页面截图而不是小鸟。
+- 分享卡片用的是 `docs/arena.webp`，少数抓取方只认 JPG/PNG，可能显示不出图。
+- 没有 service worker，断网就开不了；「本机保存」只在同一个浏览器里有效。
+- 分波战斗里尚未上场的小猪只按数量记账，不会真的生成实体，所以超远关卡的人数是一个精确的公式值（如 `3 × 2^999999`），不是一只只数出来的。
