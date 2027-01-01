@@ -135,3 +135,23 @@ test('reinforcements each spawn as real pigs and retry restores only the current
   assert.equal(game.nextLevel(), true);
   assert.equal(game.getState().totalTargets, 384n);
 });
+
+test('the 96-pig wave cap fills exactly one wave at stage 8 and splits from stage 9 on', () => {
+  const game = create();
+  for (const stage of [7, 8, 9, 10, 11, 12]) {
+    assert.equal(game.loadLevel(stage - 1), true, `stage ${stage}: load`);
+    const state = game.getState();
+    const targets = targetsAt(stage);
+    const onField = targets < 96n ? targets : 96n;
+    assert.equal(state.wave, 1n, `stage ${stage}: starts on wave 1`);
+    assert.equal(BigInt(state.totalWaves), (targets + 95n) / 96n, `stage ${stage}: total waves`);
+    assert.equal(BigInt(state.activeTargets), onField, `stage ${stage}: pigs on field`);
+    assert.equal(BigInt(state.queuedTargets) + BigInt(state.activeTargets), targets, `stage ${stage}: bookkeeping`);
+  }
+  assert.equal(game.loadLevel(7), true);
+  assert.equal(game.getState().totalWaves, 1n);
+  assert.equal(game.getState().queuedTargets, 0n);
+  assert.equal(game.loadLevel(8), true);
+  assert.equal(game.getState().totalWaves, 2n);
+  assert.equal(game.getState().queuedTargets, 96n);
+});

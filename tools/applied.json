@@ -20,7 +20,8 @@
     "prefers-reduced-transparency",
     "dialog-overscroll-contain",
     "skip-link-style",
-    "readme-known-issues"
+    "readme-known-issues",
+    "test-wave-cap-boundary"
   ],
   "runs": [
     {
@@ -148,6 +149,12 @@
       "id": "readme-known-issues",
       "result": "applied",
       "title": "README 补「已知问题」一节"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "test-wave-cap-boundary",
+      "result": "applied",
+      "title": "补一条 96 只/波上限的边界测试（第 8 关正好一波，第 9 关开始分波）"
     }
   ],
   "failed": {}
